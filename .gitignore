@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+# uploaded files (keep the empty folders)
+backend/uploads/public/*
+backend/uploads/private/*
+!backend/uploads/public/.gitkeep
+!backend/uploads/private/.gitkeep
